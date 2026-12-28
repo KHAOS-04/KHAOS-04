@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Midnight Orchid footer">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#A77CC1"/><stop offset=".5" stop-color="#58368A"/><stop offset="1" stop-color="#030016"/></linearGradient></defs>
-<path d="M0 0 C220 80 390 88 600 48 S980 0 1200 70 V110 H0Z" fill="url(#g)" opacity=".9"/>
-<path d="M0 0 C220 80 390 88 600 48 S980 0 1200 70" fill="none" stroke="#EED5E6" stroke-opacity=".45"/>
-</svg>
