@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-CS student, developer, and creative thinker. Passionate about software engineering, thoughtful UI/UX, and building technology that makes a difference. Always learning, experimenting, and turning ideas into something real.
+CS student, full stack developer, and creative thinker. Passionate about software engineering, thoughtful UI/UX, and building technology that makes a difference. Always learning, experimenting, and turning ideas into something real.
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/divider-a.svg#still"><img src="assets/divider-a.svg" width="100%" alt=""></picture></p>
 
