@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="34" viewBox="0 0 1200 34" role="img" aria-label="Orchid gradient divider">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#A77CC1" stop-opacity="0"/><stop offset=".2" stop-color="#58368A"/><stop offset=".52" stop-color="#EED5E6"/><stop offset=".82" stop-color="#58368A"/><stop offset="1" stop-color="#A77CC1" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 17 H1200" stroke="url(#g)" stroke-width="1.5"/>
+<circle cx="600" cy="17" r="4" fill="#A77CC1"/>
+<circle cx="600" cy="17" r="8" fill="none" stroke="#EED5E6" stroke-opacity=".55"/>
+</svg>
