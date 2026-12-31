@@ -11,7 +11,7 @@ CS student, developer, and creative thinker. Passionate about software engineeri
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/divider-a.svg#still"><img src="assets/divider-a.svg" width="100%" alt=""></picture></p>
 
-## Projects I made
+## Projects I made real!
 
 <p align="center">
   <a href="https://github.com/KHAOS-04/Kritter-Code">
